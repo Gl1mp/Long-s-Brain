@@ -1,6 +1,6 @@
 Const大抵有三种用法。值得一提的是，类似于可见性，这是一个编译时的用法。这是一种承诺，更利于开发者和其他想要阅读代码的人来看。
 ## 前两种用法
-我们用一个简单的程序来直观描述。[[../../C/笔记库/指针、数组与传参/常量指针和指针常量|常量指针和指针常量]]中也提及过这一点。
+我们用一个简单的程序来直观描述。[[../../../C/笔记库/指针、数组与传参/常量指针和指针常量|常量指针和指针常量]]中也提及过这一点。
 ```CPP
 constexpr int val = 3;
 
@@ -28,7 +28,7 @@ class Example
 {
 private:
 	int m_x,m_y;
-	mutable int m_val;
+	mutable int m_val; //TAG3
 public:
 	Example()
 	{
@@ -41,14 +41,14 @@ public:
 		m_x = x;
 		m_y = y;
 	}
-	void print() const
+	void print() const //TAG1
 	{
 		m_val = 4;
 		std::cout << m_x << " " << m_y << "\n";
 	}
 };
 
-void Print(const Example& example)
+void Print(const Example& example) //TAG2
 {
 	example.print();
 }
@@ -60,4 +60,5 @@ int main()
 	Print(example);
 }
 ```
-这是一个完整的CPP程序。观察`TAG1`和`TAG2`处，这两个地方要同时为`Const`不然会产生错误。在方法后的`Const`代表着这里面不会修改类中的数据。但是如果有特例一定要修改怎么办？我们可以效仿`TAG3`中的将变量设置为`Mutable`，这样即使在Const中也可以修改啦。我们在[[Mutable]]中更详细的讲述了关键字`Mutable`。
+这是一个完整的CPP程序。观察`TAG1`和`TAG2`处，这两个地方要同时为`Const`不然会产生错误。在方法后的`Const`代表着这里面不会修改类中的数据。但是如果有特例一定要修改怎么办？我们可以效仿`TAG3`中的将变量设置为`Mutable`，这样即使在Const中也可以修改了。我们在[[Mutable]]中更详细的讲述了关键字`Mutable`。
+>也就是说，const修饰的引用来的对象，为了不修改对象，在此函数中将无法调用没有const承诺的方法且无法修改成员变量。那么对于我们来说，如果类中的方法并没有修改成员，那么应该加上const修饰符以可以被const引用对象调用。
