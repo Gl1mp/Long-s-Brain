@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C&CPP/CPP/类和对象/类中的隐式转换和Explict.md",
+                "file": "C&CPP/CPP/运算符/运算符和运算符重载.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "类中的隐式转换和Explict"
+              "title": "运算符和运算符重载"
             }
           }
         ]
@@ -201,8 +201,10 @@
   },
   "active": "6b3fb753b9689f99",
   "lastOpenFiles": [
-    "C&CPP/CPP/关键字/Explicit.md",
+    "C&CPP/CPP/关键字/else if的本质.md",
+    "C&CPP/CPP/关键字/箭头运算符.md",
     "C&CPP/CPP/类和对象/类中的隐式转换和Explict.md",
+    "C&CPP/CPP/关键字/Explicit.md",
     "C&CPP/CPP/类和对象/实例化对象的基本方法.md",
     "C&CPP/CPP/类和对象/实例化对象的若干种方法.md",
     "C&CPP/CPP/运算符/三元运算符.md",
@@ -213,7 +215,6 @@
     "C&CPP/CPP/关键字/Const/Const和指针的传递.md",
     "C&CPP/CPP/关键字/Const/Const int的情况说明.md",
     "C&CPP/CPP/关键字/Const/Const的若干种情况.md",
-    "C&CPP/CPP/关键字/箭头运算符.md",
     "C&CPP/CPP/关键字/Const",
     "C&CPP/CPP/频繁使用堆内存的后果.md",
     "C&CPP/CPP/字符串/字符串.md",
@@ -227,7 +228,6 @@
     "C&CPP/CPP/函数是有默认外部链接属性的.md",
     "C&CPP/CPP/关键字/Extern.md",
     "工具/VS/项目输出和中间目录设置.md",
-    "工具/VS/VS的调试.md",
     "数据结构与算法/存储结构",
     "数据结构与算法/逻辑结构",
     "数据结构与算法/Pasted image 20260122135752.png",
