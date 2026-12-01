@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C&CPP/CPP/标准库函数/Vector和关于拷贝构造的优化.md",
+                "file": "Git/Obsidian Git 插件通过 VPN 推送 GitHub 的配置文档.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Vector和关于拷贝构造的优化"
+              "title": "Obsidian Git 插件通过 VPN 推送 GitHub 的配置文档"
             }
           }
         ]
@@ -201,8 +201,11 @@
   },
   "active": "aa667a5b63e91e5e",
   "lastOpenFiles": [
-    "C&CPP/CPP/!Index.md",
+    "Git/Pasted image 20260106104223.png",
+    "Git/Obsidian Git 插件通过 VPN 推送 GitHub 的配置文档.md",
+    "Git/开了VPNGit依旧连接错误.md",
     "C&CPP/CPP/标准库函数/Vector和关于拷贝构造的优化.md",
+    "C&CPP/CPP/!Index.md",
     "C&CPP/CPP/未命名.md",
     "C&CPP/CPP/标准库函数",
     "C&CPP/CPP/类和对象/未命名.md",
@@ -225,9 +228,6 @@
     "C&CPP/CPP/关键字/Virtual.md",
     "C&CPP/CPP/关键字/Const/基础Const.md",
     "C&CPP/CPP/关键字/Mutable.md",
-    "C&CPP/CPP/关键字/Const/Const和指针的传递.md",
-    "C&CPP/CPP/关键字/Const/Const int的情况说明.md",
-    "C&CPP/CPP/关键字/Const/Const的若干种情况.md",
     "C&CPP/CPP/关键字/Const",
     "数据结构与算法/存储结构",
     "数据结构与算法/逻辑结构",
